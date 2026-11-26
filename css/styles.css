@@ -1,0 +1,75 @@
+* {
+  padding: 0.1;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  display: block;
+  background-color: hsl(204, 66%, 71%);
+}
+
+:root {
+  /* Color primario: morado/violeta para tech */
+  --color-primario: hsl(280, 70%, 50%);
+  --color-primario-claro: hsl(280, 70%, 70%);
+  --color-primario-oscuro: hsl(280, 70%, 30%);
+  
+  /* Color de acento: verde para precios/acciones */
+  --color-acento: hsl(140, 60%, 45%);
+  --color-acento-oscuro: hsl(140, 60%, 35%);
+  
+  /* Colores neutros */
+  --color-texto: hsl(0, 0%, 20%);
+  --color-texto-claro: hsl(0, 0%, 45%);
+  --color-fondo: hsl(0, 0%, 97%);
+  --color-blanco: hsl(0, 0%, 100%);
+  
+  /* Espaciado */
+  --espacio-xs: 0.5rem;
+  --espacio-sm: 1rem;
+  --espacio-md: 1.5rem;
+  --espacio-lg: 2rem;
+  --espacio-xl: 3rem;
+  
+   /* Radios de borde */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 3px hsla(220, 20%, 20%, 0.1);
+  --shadow-md: 0 4px 12px hsla(220, 20%, 20%, 0.08);
+  --shadow-lg: 0 8px 24px hsla(220, 20%, 20%, 0.12);
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-blanco);
+  border-bottom: 2px solid hsl(0, 0%, 20%);
+  }
+
+.barra-nav {
+  display: flex;
+  flex-wrap: wrap;
+  padding-top: 0.5rem;
+  font-size: 1rem;
+  gap: 30px;
+  color: var(--color-primario-oscuro);
+  }
+
+  

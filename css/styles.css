@@ -61,15 +61,58 @@ header {
   align-items: center;
   background-color: var(--color-blanco);
   border-bottom: 2px solid hsl(0, 0%, 20%);
-  }
+}
+
+  .button-acces {
+    margin-left: auto;
+}
 
 .barra-nav {
   display: flex;
-  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
   padding-top: 0.5rem;
   font-size: 1rem;
   gap: 30px;
   color: var(--color-primario-oscuro);
+}
+
+  .barra-nav {
+    transition: 0.3ms ease;
+}
+
+  .barra-nav:hover {
+    color: hsl(0, 100%, 50%);
+}
+
+  .iniciar-a-manejar {
+   padding: 1rem;
+   text-align: center;
+   text-decoration: underline;
+   font-size: 2rem;
+}
+
+  .descripcion-iniciar-a-manejar {
+    text-align: center;
+    font-size: 1.5rem;
   }
 
-  
+  .container {
+    display: grid;
+    
+    box-sizing: border-box;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    padding: 30px;
+    background-color: hsl(141, 53%, 72%);
+    border: 2px solid hsl(0, 0%, 20%);
+    border-right: 1px solid #131212;
+  }
+
+  .container div {
+    text-align: center;
+    border-right: 2px solid #000000;
+    padding: 20px;
+  }
+
